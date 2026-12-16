@@ -19,12 +19,6 @@ O objetivo foi criar um formulário de inscrição para o Programa Trilhas, perm
 - Exibição de mensagens de erro.
 - Verificação das informações antes do envio.
 
-## Como executar o projeto
-
-1. Faça o download ou clone deste repositório.
-2. Abra a pasta do projeto.
-3. Abra o arquivo `index.html` em um navegador.
-
 ## Desenvolvido durante
 
 Programa Trilhas – Desafio 2: Formulário com Validação.
